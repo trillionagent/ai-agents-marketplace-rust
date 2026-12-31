@@ -1,0 +1,17 @@
+[package]
+name = "ai-agents-marketplace"
+version = "0.1.0"
+edition = "2021"
+description = "Client for the AI Agents Marketplace API: search AI agents, list categories and roles."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/trillionagent/ai-agents-marketplace-rust"
+homepage = "https://trillionagent.com/"
+keywords = ["ai-agents", "api-client", "marketplace", "rapidapi", "search"]
+categories = ["api-bindings", "web-programming::http-client"]
+exclude = [".github/"]
+
+[dependencies]
+serde_json = "1"
+# Blocking HTTPS with rustls; no gzip, no cookies, no async runtime.
+ureq = { version = "2", default-features = false, features = ["tls"] }
